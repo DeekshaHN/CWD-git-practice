@@ -1,1 +1,1 @@
-Intialize application
+Improve application header format
