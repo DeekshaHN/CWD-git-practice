@@ -1,3 +1,4 @@
 add footer section to application
 add search functionality to the application
 
+Enhance search functionality with filters
