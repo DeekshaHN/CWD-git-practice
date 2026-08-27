@@ -1,1 +1,1 @@
-Improve application header format
+add footer section to application
